@@ -4862,6 +4862,29 @@ Setup Photon Pair Source (Chapter 7.4)
 \end{frame}
 
 
+
+
+\begin{frame}\frametitle{Second-order correlation function $g^2(0)$}
+
+$g^2(0)$ is a measure of how often we detect two photons at times very close to each other.
+
+\begin{center}
+\includegraphics[width=10cm]{fig/bunching.jpg}
+\end{center}
+\begin{columns}
+\begin{column}{5cm}
+The "0" is $g^2(0)$ is the value at time 0; meaning the chance of finding a second photon at a infinitesimal time period after $t=0$.
+\end{column}
+\begin{column}{6cm}
+\begin{itemize}
+\item Coherent (Laser): $g^{(2)}(0) = 1$
+\item Classical Light: $g^{(2)}(0) > 1$
+\item Non-Classical Light: $g^{(2)}(0) < 1$
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
 \begin{frame}\frametitle{Single Photon?}
 Grangier-Roger-Aspect experiment
 
@@ -4887,7 +4910,7 @@ Grangier-Roger-Aspect experiment
 \end{columns}
 \end{frame}
 
-\begin{frame}\frametitle{Auto corrleations function}
+\begin{frame}\frametitle{$g^2(0)$ for Grangier–Roger–Aspect (GRA)}
 \begin{itemize}
 \item $g^2(0)$ is based on probability of simultaneous events at each detector:
 \[g^2(0) = \frac{P_{TAB}}{P_{TA} P_{TB}} \]
@@ -5209,11 +5232,68 @@ If cooling lasers are directed at chamber from six (6) orthagonal directions, th
 Note: Each incident beam path has two mirrors. The first to center the incident beam entering the chamber, the second to center the incident beam leaving the chamber.
 \end{frame}
 
-\begin{frame} \frametitle{Electro-Optical Modulators}
+\begin{frame}\frametitle{Dark State Decay and Repump}
+\begin{columns}
+\begin{column}{7.25cm}
+\begin{itemize}
+\item Off-Resonant Excitation. The excited-state hyperfine splitting between F' = 4 and F' = 3 is relatively small (~121 MHz), the cooling laser occasionally excites atoms into the F' = 3 state.
+\item Dark State Decay. From F' = 3, atoms can spontaneously decay to the F = 2, which is ~3.036 GHz away and completely dark to the cooling laser.
+\item Repumping. The repump laser pumps atoms out of F = 2 back into F' = 3, where they decay back into the F = 3 cooling cycle.
+\end{itemize}
+\end{column}
+\begin{column}{4.0cm}
 \begin{center}
-\includegraphics[width=5cm]{fig/MOT_EOM.jpg}
+\begin{center}
+\includegraphics[width=3.5cm]{fig/Rb85_repump.png}
 \end{center}
+\end{center}
+\end{column}
+\end{columns}
 \end{frame}
+
+\begin{frame}\frametitle{3 GHz Sidebands for Repump}
+\begin{columns}
+\begin{column}{6.5cm}
+\begin{itemize}
+\item An Electro-Optical Modulator (EOM) is an optical device in which a signal-controlled element exhibiting an electro–optic effect is used to modulate a beam of light.
+\item The application of a sinusoidally varying potential voltage (frequency = $\omega_m$) creates a time-varying change in phase of the light (frequency = $\omega_0$) passing through the EOM.
+\item This creates sidebands at $\omega_0 + \omega_m$ and $\omega_0 - \omega_m$
+\end{itemize}
+
+\end{column}
+\begin{column}{5.0cm}
+\begin{center}
+\begin{center}
+\includegraphics[width=2.5cm]{fig/MOT_EOM.jpg}
+\includegraphics[width=5.0cm]{fig/sidebands.png}
+\end{center}
+\end{center}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}\frametitle{If F=2 to F =3 is 3.063 GHz, then why 2.962 GHz}
+\begin{columns}
+\begin{column}{7cm}
+\begin{itemize}
+\item The repump goal is to pump atoms out of F = 2 back into F' = 3.
+\item F' = 3 is 121 MHz lower energy than F' = 4
+\item The cooling laser is going to be modulated to detune F = 3 to F' = 4 by 20 MHz
+\item Repump = Cooling frequency + 3.036 GHz - (121 MHz - 20 MHz)
+\item Reump = 3.962 GHz 
+\end{itemize}
+\end{column}
+\begin{column}{4.5cm}
+\begin{center}
+\begin{center}
+\includegraphics[width=3.75cm]{fig/Rb85_repump.png}
+\end{center}
+\end{center}
+\end{column}
+\end{columns}
+\end{frame}
+
+
 
 \begin{frame} \frametitle{Acusto-Optical Modulators}
 \begin{center}
@@ -5221,6 +5301,11 @@ Note: Each incident beam path has two mirrors. The first to center the incident 
 \end{center}
 \end{frame}
 
+\begin{frame} \frametitle{Acusto-Optical Modulators}
+\begin{center}
+\includegraphics[width=8cm]{fig/AOM1.jpg}
+\end{center}
+\end{frame}
 
 \begin{frame}\frametitle{Rb85 Absorption Spectrum - Crossover}
 \begin{columns}
@@ -5241,21 +5326,35 @@ Note: Each incident beam path has two mirrors. The first to center the incident 
 
 \begin{frame}\frametitle{Rb85 Absorption Spectrum - Crossover}
 \begin{columns}
-\begin{column}{6.5cm}
+\begin{column}{5.5cm}
 \begin{center}
-\includegraphics[width=6cm]{fig/Rb85_AOMScheme.jpg}
+\includegraphics[width=5cm]{fig/Rb85_AOMScheme.jpg}
 \end{center}
 \end{column}
-\begin{column}{5cm}
+\begin{column}{6cm}
 \begin{itemize}
-\item Lock to
-\item 200 MHz
-\item Double Pass
-\item Result
+\item Lock to F'= 3/4 Crossover which is 60.5 MHz away from the F = 3 to F' = 4 energy.
+\item Add 200 MHz with an AOM.
+\item Subtract 80 MHz twice (160 MHz total) using a double pass AOM scheme. 
+\item Results in the cooling laser being detuned from the F = 3 to F' = 4 transition by 20.5 MHz.
 \end{itemize}
 \end{column}
 \end{columns}
 \end{frame}
+
+\begin{frame} \frametitle{Acusto-Optical Modulators}
+\begin{center}
+\includegraphics[width=11cm]{fig/AOM2.jpg}
+\end{center}
+\begin{itemize}
+\item Vertically polarized light passes through the PBS
+\item The first pass of the AOM subtracts 80 MHz
+\item The zeroth order beam is blocked with an iris, the -1 order is reflected back to the AOM (which subtracts another 80 MHz)
+\item A Quarter Wave Plate is used to rotate the polarization to horizontal.
+\item The light after the second pass of the AOM is now reflected by the PBS
+\end{itemize}
+\end{frame}
+
 
 \begin{frame}\frametitle{Magtenitc Field}
 \begin{columns}
