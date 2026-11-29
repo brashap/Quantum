@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2022.11.28)  22 NOV 2026 18:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex 2022.11.28)  29 NOV 2026 11:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -5813,436 +5813,463 @@ Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5233.
  [361
 
  <./fig/MOT_retro3.jpg>]
-<fig/Rb85_repump.png, id=3588, 275.0275pt x 421.575pt>
-File: fig/Rb85_repump.png Graphic file (type png)
-<use fig/Rb85_repump.png>
-Package pdftex.def Info: fig/Rb85_repump.png  used on input line 5252.
-(pdftex.def)             Requested size: 99.58464pt x 152.64816pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5252.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [362
-
- <./fig/Rb85_repump.png>]
-<fig/MOT_EOM.jpg, id=3596, 155.58125pt x 170.6375pt>
-File: fig/MOT_EOM.jpg Graphic file (type jpg)
-<use fig/MOT_EOM.jpg>
-Package pdftex.def Info: fig/MOT_EOM.jpg  used on input line 5273.
-(pdftex.def)             Requested size: 71.13188pt x 78.0151pt.
-<fig/sidebands.png, id=3597, 384.43625pt x 288.07625pt>
-File: fig/sidebands.png Graphic file (type png)
-<use fig/sidebands.png>
-Package pdftex.def Info: fig/sidebands.png  used on input line 5273.
-(pdftex.def)             Requested size: 142.26378pt x 106.6085pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5273.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [363
-
- <./fig/MOT_EOM.jpg> <./fig/sidebands.png>]
-File: fig/Rb85_repump.png Graphic file (type png)
-<use fig/Rb85_repump.png>
-Package pdftex.def Info: fig/Rb85_repump.png  used on input line 5294.
-(pdftex.def)             Requested size: 106.69783pt x 163.55159pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5294.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [364
-
-]
-<fig/MOT_AOM_GH.jpg, id=3613, 252.19218pt x 170.88844pt>
+<fig/MOT_AOM_GH.jpg, id=3588, 252.19218pt x 170.88844pt>
 File: fig/MOT_AOM_GH.jpg Graphic file (type jpg)
 <use fig/MOT_AOM_GH.jpg>
-Package pdftex.def Info: fig/MOT_AOM_GH.jpg  used on input line 5302.
+Package pdftex.def Info: fig/MOT_AOM_GH.jpg  used on input line 5243.
 (pdftex.def)             Requested size: 227.62204pt x 154.24144pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5302.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5243.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [365
+ [362
 
  <./fig/MOT_AOM_GH.jpg>]
-<fig/AOM1.jpg, id=3621, 610.28pt x 341.275pt>
+<fig/AOM1.jpg, id=3596, 610.28pt x 341.275pt>
 File: fig/AOM1.jpg Graphic file (type jpg)
 <use fig/AOM1.jpg>
-Package pdftex.def Info: fig/AOM1.jpg  used on input line 5320.
+Package pdftex.def Info: fig/AOM1.jpg  used on input line 5261.
 (pdftex.def)             Requested size: 170.71652pt x 95.46782pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5320.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5261.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [366
+ [363
 
  <./fig/AOM1.jpg>]
-<fig/Rb85_xover.jpg, id=3629, 641.39626pt x 554.07pt>
+<fig/aomoff.jpg, id=3604, 3011.25pt x 4015.0pt>
+File: fig/aomoff.jpg Graphic file (type jpg)
+<use fig/aomoff.jpg>
+Package pdftex.def Info: fig/aomoff.jpg  used on input line 5278.
+(pdftex.def)             Requested size: 128.0374pt x 170.68118pt.
+<fig/aomon.jpg, id=3605, 3011.25pt x 4015.0pt>
+File: fig/aomon.jpg Graphic file (type jpg)
+<use fig/aomon.jpg>
+Package pdftex.def Info: fig/aomon.jpg  used on input line 5278.
+(pdftex.def)             Requested size: 128.0374pt x 170.68118pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5278.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [364
+
+ <./fig/aomoff.jpg> <./fig/aomon.jpg>]
+<fig/Rb85_xover.jpg, id=3613, 641.39626pt x 554.07pt>
 File: fig/Rb85_xover.jpg Graphic file (type jpg)
 <use fig/Rb85_xover.jpg>
-Package pdftex.def Info: fig/Rb85_xover.jpg  used on input line 5337.
+Package pdftex.def Info: fig/Rb85_xover.jpg  used on input line 5296.
 (pdftex.def)             Requested size: 156.49014pt x 135.17766pt.
-<fig/Rb85_xover2a.jpg, id=3630, 998.73125pt x 557.08125pt>
+<fig/Rb85_xover2a.jpg, id=3614, 998.73125pt x 557.08125pt>
 File: fig/Rb85_xover2a.jpg Graphic file (type jpg)
 <use fig/Rb85_xover2a.jpg>
-Package pdftex.def Info: fig/Rb85_xover2a.jpg  used on input line 5337.
+Package pdftex.def Info: fig/Rb85_xover2a.jpg  used on input line 5296.
 (pdftex.def)             Requested size: 156.49014pt x 87.28174pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5337.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5296.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [367
+ [365
 
  <./fig/Rb85_xover.jpg> <./fig/Rb85_xover2a.jpg>]
 File: fig/Rb85_AOMScheme.jpg Graphic file (type jpg)
 <use fig/Rb85_AOMScheme.jpg>
-Package pdftex.def Info: fig/Rb85_AOMScheme.jpg  used on input line 5355.
+Package pdftex.def Info: fig/Rb85_AOMScheme.jpg  used on input line 5314.
 (pdftex.def)             Requested size: 142.26378pt x 151.02757pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5355.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5314.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [368
+ [366
 
 ]
-<fig/AOM2.jpg, id=3646, 749.80125pt x 171.64125pt>
+<fig/AOM2.jpg, id=3629, 749.80125pt x 171.64125pt>
 File: fig/AOM2.jpg Graphic file (type jpg)
 <use fig/AOM2.jpg>
-Package pdftex.def Info: fig/AOM2.jpg  used on input line 5368.
+Package pdftex.def Info: fig/AOM2.jpg  used on input line 5327.
 (pdftex.def)             Requested size: 312.9803pt x 71.6462pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5368.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5327.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
-
-[369
+ [367
 
  <./fig/AOM2.jpg>]
-<fig/MOT_Coils.jpg, id=3654, 4015.0pt x 3011.25pt>
-File: fig/MOT_Coils.jpg Graphic file (type jpg)
-<use fig/MOT_Coils.jpg>
-Package pdftex.def Info: fig/MOT_Coils.jpg  used on input line 5389.
-(pdftex.def)             Requested size: 85.35826pt x 64.00545pt.
+<fig/EOMoverview.jpg, id=3638, 624.3325pt x 467.7475pt>
+File: fig/EOMoverview.jpg Graphic file (type jpg)
+<use fig/EOMoverview.jpg>
+Package pdftex.def Info: fig/EOMoverview.jpg  used on input line 5333.
+(pdftex.def)             Requested size: 256.0748pt x 191.84908pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5389.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5333.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [368
+
+ <./fig/EOMoverview.jpg>]
+<fig/Rb85_repump.png, id=3646, 275.0275pt x 421.575pt>
+File: fig/Rb85_repump.png Graphic file (type png)
+<use fig/Rb85_repump.png>
+Package pdftex.def Info: fig/Rb85_repump.png  used on input line 5353.
+(pdftex.def)             Requested size: 99.58464pt x 152.64816pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5353.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [369
+
+ <./fig/Rb85_repump.png>]
+<fig/MOT_EOM.jpg, id=3654, 155.58125pt x 170.6375pt>
+File: fig/MOT_EOM.jpg Graphic file (type jpg)
+<use fig/MOT_EOM.jpg>
+Package pdftex.def Info: fig/MOT_EOM.jpg  used on input line 5373.
+(pdftex.def)             Requested size: 71.13188pt x 78.0151pt.
+<fig/sidebands.png, id=3655, 384.43625pt x 288.07625pt>
+File: fig/sidebands.png Graphic file (type png)
+<use fig/sidebands.png>
+Package pdftex.def Info: fig/sidebands.png  used on input line 5373.
+(pdftex.def)             Requested size: 142.26378pt x 106.6085pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5373.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [370
 
- <./fig/MOT_Coils.jpg>] [371
-
-]
-<fig/bitQubit.png, id=3680, 875.52094pt x 432.86719pt>
-File: fig/bitQubit.png Graphic file (type png)
-<use fig/bitQubit.png>
-Package pdftex.def Info: fig/bitQubit.png  used on input line 5398.
-(pdftex.def)             Requested size: 312.9803pt x 154.74223pt.
+ <./fig/MOT_EOM.jpg> <./fig/sidebands.png>]
+File: fig/Rb85_repump.png Graphic file (type png)
+<use fig/Rb85_repump.png>
+Package pdftex.def Info: fig/Rb85_repump.png  used on input line 5394.
+(pdftex.def)             Requested size: 106.69783pt x 163.55159pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5398.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5394.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [371
+
+]
+<fig/MOT_Coils.jpg, id=3671, 4015.0pt x 3011.25pt>
+File: fig/MOT_Coils.jpg Graphic file (type jpg)
+<use fig/MOT_Coils.jpg>
+Package pdftex.def Info: fig/MOT_Coils.jpg  used on input line 5415.
+(pdftex.def)             Requested size: 85.35826pt x 64.00545pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5415.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [372
 
- <./fig/bitQubit.png>] [373
+ <./fig/MOT_Coils.jpg>] [373
 
 ]
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5411.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [374
-
-]
-<fig/typeofqubit0.jpg, id=3714, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit0.jpg Graphic file (type jpg)
-<use fig/typeofqubit0.jpg>
-Package pdftex.def Info: fig/typeofqubit0.jpg  used on input line 5417.
-(pdftex.def)             Requested size: 312.9803pt x 175.46957pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5417.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [375
-
- <./fig/typeofqubit0.jpg>]
+<fig/bitQubit.png, id=3698, 875.52094pt x 432.86719pt>
+File: fig/bitQubit.png Graphic file (type png)
+<use fig/bitQubit.png>
+Package pdftex.def Info: fig/bitQubit.png  used on input line 5424.
+(pdftex.def)             Requested size: 312.9803pt x 154.74223pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
 Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5424.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [374
+
+ <./fig/bitQubit.png>]
+[375
+
+]
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5437.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [376
 
 ]
-<fig/typeofqubit2.jpg, id=3729, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit2.jpg Graphic file (type jpg)
-<use fig/typeofqubit2.jpg>
-Package pdftex.def Info: fig/typeofqubit2.jpg  used on input line 5430.
-(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
+<fig/typeofqubit0.jpg, id=3731, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit0.jpg Graphic file (type jpg)
+<use fig/typeofqubit0.jpg>
+Package pdftex.def Info: fig/typeofqubit0.jpg  used on input line 5443.
+(pdftex.def)             Requested size: 312.9803pt x 175.46957pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5430.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5443.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [377
 
- <./fig/typeofqubit2.jpg>]
-File: fig/typeofqubit2.jpg Graphic file (type jpg)
-<use fig/typeofqubit2.jpg>
-Package pdftex.def Info: fig/typeofqubit2.jpg  used on input line 5436.
-(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
+ <./fig/typeofqubit0.jpg>]
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5436.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5450.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [378
 
 ]
-<fig/typeofqubit3.jpg, id=3744, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit3.jpg Graphic file (type jpg)
-<use fig/typeofqubit3.jpg>
-Package pdftex.def Info: fig/typeofqubit3.jpg  used on input line 5442.
+<fig/typeofqubit2.jpg, id=3746, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit2.jpg Graphic file (type jpg)
+<use fig/typeofqubit2.jpg>
+Package pdftex.def Info: fig/typeofqubit2.jpg  used on input line 5456.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5442.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5456.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [379
 
+ <./fig/typeofqubit2.jpg>]
+File: fig/typeofqubit2.jpg Graphic file (type jpg)
+<use fig/typeofqubit2.jpg>
+Package pdftex.def Info: fig/typeofqubit2.jpg  used on input line 5462.
+(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5462.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+[380
+
+]
+<fig/typeofqubit3.jpg, id=3762, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit3.jpg Graphic file (type jpg)
+<use fig/typeofqubit3.jpg>
+Package pdftex.def Info: fig/typeofqubit3.jpg  used on input line 5468.
+(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5468.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [381
+
  <./fig/typeofqubit3.jpg>]
-<fig/typeofqubit4.jpg, id=3753, 1117.17375pt x 626.34pt>
+<fig/typeofqubit4.jpg, id=3770, 1117.17375pt x 626.34pt>
 File: fig/typeofqubit4.jpg Graphic file (type jpg)
 <use fig/typeofqubit4.jpg>
-Package pdftex.def Info: fig/typeofqubit4.jpg  used on input line 5448.
+Package pdftex.def Info: fig/typeofqubit4.jpg  used on input line 5474.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5448.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [380
-
- <./fig/typeofqubit4.jpg>]
-<fig/typeofqubit5.jpg, id=3761, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit5.jpg Graphic file (type jpg)
-<use fig/typeofqubit5.jpg>
-Package pdftex.def Info: fig/typeofqubit5.jpg  used on input line 5454.
-(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5454.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
-
-[381
-
- <./fig/typeofqubit5.jpg>]
-<fig/typeofqubit6.jpg, id=3769, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit6.jpg Graphic file (type jpg)
-<use fig/typeofqubit6.jpg>
-Package pdftex.def Info: fig/typeofqubit6.jpg  used on input line 5460.
-(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5460.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5474.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [382
 
- <./fig/typeofqubit6.jpg>]
-<fig/typeofqubit7.jpg, id=3777, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit7.jpg Graphic file (type jpg)
-<use fig/typeofqubit7.jpg>
-Package pdftex.def Info: fig/typeofqubit7.jpg  used on input line 5466.
+ <./fig/typeofqubit4.jpg>]
+<fig/typeofqubit5.jpg, id=3778, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit5.jpg Graphic file (type jpg)
+<use fig/typeofqubit5.jpg>
+Package pdftex.def Info: fig/typeofqubit5.jpg  used on input line 5480.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5466.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5480.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [383
 
- <./fig/typeofqubit7.jpg>]
-<fig/typeofqubit8.jpg, id=3785, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit8.jpg Graphic file (type jpg)
-<use fig/typeofqubit8.jpg>
-Package pdftex.def Info: fig/typeofqubit8.jpg  used on input line 5472.
+ <./fig/typeofqubit5.jpg>]
+<fig/typeofqubit6.jpg, id=3786, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit6.jpg Graphic file (type jpg)
+<use fig/typeofqubit6.jpg>
+Package pdftex.def Info: fig/typeofqubit6.jpg  used on input line 5486.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5472.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5486.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [384
 
- <./fig/typeofqubit8.jpg>]
-<fig/typeofqubit9.jpg, id=3793, 1117.17375pt x 626.34pt>
-File: fig/typeofqubit9.jpg Graphic file (type jpg)
-<use fig/typeofqubit9.jpg>
-Package pdftex.def Info: fig/typeofqubit9.jpg  used on input line 5478.
+ <./fig/typeofqubit6.jpg>]
+<fig/typeofqubit7.jpg, id=3794, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit7.jpg Graphic file (type jpg)
+<use fig/typeofqubit7.jpg>
+Package pdftex.def Info: fig/typeofqubit7.jpg  used on input line 5492.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5478.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5492.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [385
 
- <./fig/typeofqubit9.jpg>]
-<fig/typeofqubitA.jpg, id=3802, 1117.17375pt x 626.34pt>
-File: fig/typeofqubitA.jpg Graphic file (type jpg)
-<use fig/typeofqubitA.jpg>
-Package pdftex.def Info: fig/typeofqubitA.jpg  used on input line 5484.
+ <./fig/typeofqubit7.jpg>]
+<fig/typeofqubit8.jpg, id=3803, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit8.jpg Graphic file (type jpg)
+<use fig/typeofqubit8.jpg>
+Package pdftex.def Info: fig/typeofqubit8.jpg  used on input line 5498.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5484.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5498.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [386
 
-[386
-
- <./fig/typeofqubitA.jpg>]
-<fig/typeofqubitB.jpg, id=3811, 1117.17375pt x 626.34pt>
-File: fig/typeofqubitB.jpg Graphic file (type jpg)
-<use fig/typeofqubitB.jpg>
-Package pdftex.def Info: fig/typeofqubitB.jpg  used on input line 5490.
+ <./fig/typeofqubit8.jpg>]
+<fig/typeofqubit9.jpg, id=3812, 1117.17375pt x 626.34pt>
+File: fig/typeofqubit9.jpg Graphic file (type jpg)
+<use fig/typeofqubit9.jpg>
+Package pdftex.def Info: fig/typeofqubit9.jpg  used on input line 5504.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5490.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5504.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [387
 
- <./fig/typeofqubitB.jpg>]
-<fig/typeofqubitD.jpg, id=3819, 1117.17375pt x 626.34pt>
-File: fig/typeofqubitD.jpg Graphic file (type jpg)
-<use fig/typeofqubitD.jpg>
-Package pdftex.def Info: fig/typeofqubitD.jpg  used on input line 5496.
+ <./fig/typeofqubit9.jpg>]
+<fig/typeofqubitA.jpg, id=3820, 1117.17375pt x 626.34pt>
+File: fig/typeofqubitA.jpg Graphic file (type jpg)
+<use fig/typeofqubitA.jpg>
+Package pdftex.def Info: fig/typeofqubitA.jpg  used on input line 5510.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5496.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5510.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [388
 
- <./fig/typeofqubitD.jpg>]
-<fig/typeofqubitE.jpg, id=3827, 1117.17375pt x 626.34pt>
-File: fig/typeofqubitE.jpg Graphic file (type jpg)
-<use fig/typeofqubitE.jpg>
-Package pdftex.def Info: fig/typeofqubitE.jpg  used on input line 5503.
+ <./fig/typeofqubitA.jpg>]
+<fig/typeofqubitB.jpg, id=3828, 1117.17375pt x 626.34pt>
+File: fig/typeofqubitB.jpg Graphic file (type jpg)
+<use fig/typeofqubitB.jpg>
+Package pdftex.def Info: fig/typeofqubitB.jpg  used on input line 5516.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5503.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5516.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [389
 
- <./fig/typeofqubitE.jpg>]
-<fig/typeofqubitF.jpg, id=3835, 1117.17375pt x 626.34pt>
-File: fig/typeofqubitF.jpg Graphic file (type jpg)
-<use fig/typeofqubitF.jpg>
-Package pdftex.def Info: fig/typeofqubitF.jpg  used on input line 5509.
+ <./fig/typeofqubitB.jpg>]
+<fig/typeofqubitD.jpg, id=3836, 1117.17375pt x 626.34pt>
+File: fig/typeofqubitD.jpg Graphic file (type jpg)
+<use fig/typeofqubitD.jpg>
+Package pdftex.def Info: fig/typeofqubitD.jpg  used on input line 5522.
 (pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5509.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5522.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [390
 
- <./fig/typeofqubitF.jpg>]
+ <./fig/typeofqubitD.jpg>]
+<fig/typeofqubitE.jpg, id=3844, 1117.17375pt x 626.34pt>
+File: fig/typeofqubitE.jpg Graphic file (type jpg)
+<use fig/typeofqubitE.jpg>
+Package pdftex.def Info: fig/typeofqubitE.jpg  used on input line 5529.
+(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5513.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5529.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
 
 [391
 
-]
+ <./fig/typeofqubitE.jpg>]
+<fig/typeofqubitF.jpg, id=3853, 1117.17375pt x 626.34pt>
+File: fig/typeofqubitF.jpg Graphic file (type jpg)
+<use fig/typeofqubitF.jpg>
+Package pdftex.def Info: fig/typeofqubitF.jpg  used on input line 5535.
+(pdftex.def)             Requested size: 341.43306pt x 191.42047pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5518.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5535.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [392
 
-]
-<fig/qscoutTrappedIon.jpg, id=3858, 803.0pt x 446.66875pt>
-File: fig/qscoutTrappedIon.jpg Graphic file (type jpg)
-<use fig/qscoutTrappedIon.jpg>
-Package pdftex.def Info: fig/qscoutTrappedIon.jpg  used on input line 5530.
-(pdftex.def)             Requested size: 142.26378pt x 79.1292pt.
+ <./fig/typeofqubitF.jpg>]
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5530.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5539.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [393
 
-Overfull \vbox (34.45445pt too high) detected at line 5530
- []
-
-[393
-
- <./fig/qscoutTrappedIon.jpg>]
+]
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5537.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5544.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [394
 
 ]
+<fig/qscoutTrappedIon.jpg, id=3875, 803.0pt x 446.66875pt>
+File: fig/qscoutTrappedIon.jpg Graphic file (type jpg)
+<use fig/qscoutTrappedIon.jpg>
+Package pdftex.def Info: fig/qscoutTrappedIon.jpg  used on input line 5556.
+(pdftex.def)             Requested size: 142.26378pt x 79.1292pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5541.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5556.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [395
 
-] [396
+Overfull \vbox (34.45445pt too high) detected at line 5556
+ []
+
+[395
+
+ <./fig/qscoutTrappedIon.jpg>]
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5563.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [396
 
 ]
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5558.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5567.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [397
 
-]
-<fig/qt1.jpg, id=3905, 620.3175pt x 612.2875pt>
-File: fig/qt1.jpg Graphic file (type jpg)
-<use fig/qt1.jpg>
-Package pdftex.def Info: fig/qt1.jpg  used on input line 5579.
-(pdftex.def)             Requested size: 142.26378pt x 140.42142pt.
-File: fig/ddclogotransparent.png Graphic file (type png)
-<use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5579.
-(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [398
+] [398
 
- <./fig/qt1.jpg>]
+]
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5592.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5584.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [399
 
 ]
+<fig/qt1.jpg, id=3922, 620.3175pt x 612.2875pt>
+File: fig/qt1.jpg Graphic file (type jpg)
+<use fig/qt1.jpg>
+Package pdftex.def Info: fig/qt1.jpg  used on input line 5605.
+(pdftex.def)             Requested size: 142.26378pt x 140.42142pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5614.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5605.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [400
 
-]
-<fig/qt2.jpg, id=3927, 606.265pt x 595.22375pt>
-File: fig/qt2.jpg Graphic file (type jpg)
-<use fig/qt2.jpg>
-Package pdftex.def Info: fig/qt2.jpg  used on input line 5620.
-(pdftex.def)             Requested size: 199.16928pt x 195.54346pt.
+ <./fig/qt1.jpg>]
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5620.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5618.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
  [401
 
+]
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5640.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [402
+
+]
+<fig/qt2.jpg, id=3945, 606.265pt x 595.22375pt>
+File: fig/qt2.jpg Graphic file (type jpg)
+<use fig/qt2.jpg>
+Package pdftex.def Info: fig/qt2.jpg  used on input line 5646.
+(pdftex.def)             Requested size: 199.16928pt x 195.54346pt.
+File: fig/ddclogotransparent.png Graphic file (type png)
+<use fig/ddclogotransparent.png>
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5646.
+(pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
+ [403
+
  <./fig/qt2.jpg>]
-<fig/qtdone.jpg, id=3935, 947.54pt x 601.24625pt>
+<fig/qtdone.jpg, id=3954, 947.54pt x 601.24625pt>
 File: fig/qtdone.jpg Graphic file (type jpg)
 <use fig/qtdone.jpg>
-Package pdftex.def Info: fig/qtdone.jpg  used on input line 5627.
+Package pdftex.def Info: fig/qtdone.jpg  used on input line 5653.
 (pdftex.def)             Requested size: 312.9803pt x 198.59535pt.
 File: fig/ddclogotransparent.png Graphic file (type png)
 <use fig/ddclogotransparent.png>
-Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5627.
+Package pdftex.def Info: fig/ddclogotransparent.png  used on input line 5653.
 (pdftex.def)             Requested size: 28.45094pt x 28.45094pt.
- [402
+ [404
 
  <./fig/qtdone.jpg>]
 \tf@nav=\write7
@@ -6266,10 +6293,10 @@ Package rerunfilecheck Info: File `quantum.out' has not changed.
 (rerunfilecheck)             Checksum: D613EFF299FA54465D658DB7B3ECD093;4319.
  ) 
 Here is how much of TeX's memory you used:
- 39208 strings out of 478268
- 797295 string characters out of 5846346
- 1470859 words of memory out of 5000000
- 55506 multiletter control sequences out of 15000+600000
+ 39237 strings out of 478268
+ 797776 string characters out of 5846346
+ 1470941 words of memory out of 5000000
+ 55528 multiletter control sequences out of 15000+600000
  486014 words of font info for 88 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,15n,122p,526b,1334s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -6295,10 +6322,10 @@ ve/2022/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive
 22/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb></usr/local/texlive/2022
 /texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb></usr/local/texlive/2022/t
 exmf-dist/fonts/type1/public/cm-super/sfss1440.pfb>
-Output written on quantum.pdf (402 pages, 72910011 bytes).
+Output written on quantum.pdf (404 pages, 73622497 bytes).
 PDF statistics:
- 4225 PDF objects out of 4296 (max. 8388607)
- 3060 compressed objects within 31 object streams
- 835 named destinations out of 1000 (max. 500000)
- 3397 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 4243 PDF objects out of 4296 (max. 8388607)
+ 3073 compressed objects within 31 object streams
+ 839 named destinations out of 1000 (max. 500000)
+ 3412 words of extra memory for PDF output out of 10000 (max. 10000000)
 
