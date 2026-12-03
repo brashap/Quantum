@@ -5,4 +5,5 @@
 \beamer@sectionintoc {5}{Diodes and Photodetectors}{52}{0}{5}
 \beamer@sectionintoc {6}{Operational Amplifiers}{58}{0}{6}
 \beamer@sectionintoc {7}{Frequency Generators and Amplifiers}{76}{0}{7}
-\beamer@sectionintoc {8}{Extra Extra Read All About It}{89}{0}{8}
+\beamer@sectionintoc {8}{Bonus - 3D Printing}{89}{0}{8}
+\beamer@sectionintoc {9}{Extra Extra Read All About It}{91}{0}{9}
